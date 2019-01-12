@@ -6,8 +6,8 @@ Token is just a dictionary that consists of:
 
 |Field| What is it|
 |---------|---------------------|
-|Keyword  | Is a stream of chars|
-|Lexem    | Is a token name|
+|Keyword  | Stream of chars|
+|Lexem    | Token name (Lexem)|
 |Word     |Word index in source stream|
 |Line     |Source stream line index that consist this word|
 
