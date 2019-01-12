@@ -2,13 +2,16 @@
 ## Structure
 Lexer is a part of Parser, that translates stream of chars to tokens.
 
-Token is just an dictionary that consists of:
-- Keyword. Is a stream of chars.
-- Lexem. Is a token name.
-- Word. Word index in source stream.
-- Line. Source stream line index that consist this word.
+Token is just a dictionary that consists of:
 
-In Exodus lexer is just an array of tokens templates that consists of:
+|Field| What is it|
+|---------|---------------------|
+|Keyword  | Is a stream of chars|
+|Lexem    | Is a token name|
+|Word     |Word index in source stream|
+|Line     |Source stream line index that consist this word|
+
+In Exodus lexer is just an array of token templates consists of:
 - Token name.
 - Regular expression or list of keywords.
 ```json
